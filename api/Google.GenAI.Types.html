@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -149,6 +155,13 @@ API.</p>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.AspectRatioConverter.html">AspectRatioConverter</a></dt>
       <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.AudioMetadata.html">AudioMetadata</a></dt>
+      <dd><p>Metadata describes the input audio content.  Set this in <code>Part.audio_metadata</code> or
+<code>FunctionResponsePart.audio_metadata</code> when <code>inline_data</code> or <code>file_data</code> contains audio to
+configure static audio preprocessing.</p>
+</dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.AudioResponseFormat.html">AudioResponseFormat</a></dt>
@@ -304,6 +317,14 @@ audio, and video.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.ClaudeFile.html">ClaudeFile</a></dt>
+      <dd><p>A file that can be referenced by ID from subsequent Claude model requests. The JSON
+representation of this message matches the Claude Files API File object field-for-field, so
+that code written against that API parses these responses unchanged. This data type is not
+supported in Gemini API.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ClientOptions.html">ClientOptions</a></dt>
       <dd><p>Client options to be used in the client instantiation.</p>
 </dd>
@@ -321,12 +342,19 @@ structured data rows) in batch. This data type is not supported in Gemini API.</
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.CompositeReinforcementTuningRewardConfig.html">CompositeReinforcementTuningRewardConfig</a></dt>
-      <dd><p>Composite reinforcement tuning reward config.</p>
+      <dd><p>Composite reward function configuration for reinforcement tuning. This data type is not
+supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.CompositeReinforcementTuningRewardConfigWeightedRewardConfig.html">CompositeReinforcementTuningRewardConfigWeightedRewardConfig</a></dt>
-      <dd><p>Composite reinforcement tuning reward config weighted reward config.</p>
+      <dd><p>Reward function configuration with a weight. The weight is used to combine the reward with
+other rewards. This data type is not supported in Gemini API.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.ComputerUse.html">ComputerUse</a></dt>
+      <dd><p>A tool that enables the model to interact directly with a computer environment.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -337,11 +365,6 @@ structured data rows) in batch. This data type is not supported in Gemini API.</
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ComputeTokensResponse.html">ComputeTokensResponse</a></dt>
       <dd><p>Response for computing tokens.</p>
-</dd>
-    </dl>
-    <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.ComputerUse.html">ComputerUse</a></dt>
-      <dd><p>A tool that enables the model to interact directly with a computer environment.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -441,13 +464,13 @@ for the model to fill in based on the prompt.</p>
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.CustomOutput.html">CustomOutput</a></dt>
-      <dd><p>Spec for custom output. This data type is not supported in Gemini API.</p>
+      <dt><a class="xref" href="Google.GenAI.Types.CustomizedAvatar.html">CustomizedAvatar</a></dt>
+      <dd><p>Configures the customized avatar to be used in the session.</p>
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.CustomizedAvatar.html">CustomizedAvatar</a></dt>
-      <dd><p>Configures the customized avatar to be used in the session.</p>
+      <dt><a class="xref" href="Google.GenAI.Types.CustomOutput.html">CustomOutput</a></dt>
+      <dd><p>Spec for custom output. This data type is not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -531,6 +554,17 @@ sampled from the teacher model. This data type is not supported in Gemini API.</
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.DocumentMetadata.html">DocumentMetadata</a></dt>
+      <dd><p>Metadata describes the input document content.  Set this in <code>Part.document_metadata</code> or
+<code>FunctionResponsePart.document_metadata</code> when <code>inline_data</code> or <code>file_data</code> contains a document
+to configure static document preprocessing.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.DocumentMetadataContentLayerConverter.html">DocumentMetadataContentLayerConverter</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.DownloadFileConfig.html">DownloadFileConfig</a></dt>
       <dd><p>Used to override the default configuration.</p>
 </dd>
@@ -570,7 +604,7 @@ sampled from the teacher model. This data type is not supported in Gemini API.</
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.EmbedContentMetadata.html">EmbedContentMetadata</a></dt>
-      <dd><p>Request-level metadata for the Gemini Enterprise Agent Platform Embed Content API.</p>
+      <dd><p>Request-level metadata for the Gemini platform Embed Content API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -593,13 +627,13 @@ resource. This data type is not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.EndSensitivityConverter.html">EndSensitivityConverter</a></dt>
-      <dd></dd>
-    </dl>
-    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.Endpoint.html">Endpoint</a></dt>
       <dd><p>An endpoint where you deploy models.</p>
 </dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.EndSensitivityConverter.html">EndSensitivityConverter</a></dt>
+      <dd></dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.EnterpriseWebSearch.html">EnterpriseWebSearch</a></dt>
@@ -757,7 +791,7 @@ field.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.FunctionResponsePart.html">FunctionResponsePart</a></dt>
-      <dd><p>A datatype containing media that is part of a <code>FunctionResponse</code> message. A
+      <dd><p>A datatype containing media that is part of a <code>FunctionResponse</code> message.  A
 <code>FunctionResponsePart</code> consists of data which has an associated datatype. A
 <code>FunctionResponsePart</code> can only contain one of the accepted types in
 <code>FunctionResponsePart.data</code>. A <code>FunctionResponsePart</code> must have a fixed IANA MIME type
@@ -805,9 +839,22 @@ stream chunk and only if no candidates were generated due to content violations.
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.GenerateContentResponseUsageMetadata.html">GenerateContentResponseUsageMetadata</a></dt>
-      <dd><p>Usage metadata about the content generation request and response. This message provides a
-detailed breakdown of token usage and other relevant metrics. This data type is not supported
-in Gemini API.</p>
+      <dd><p>Usage metadata about the content generation request and response.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.GeneratedImage.html">GeneratedImage</a></dt>
+      <dd><p>An output image.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.GeneratedImageMask.html">GeneratedImageMask</a></dt>
+      <dd><p>A generated image mask.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.GeneratedVideo.html">GeneratedVideo</a></dt>
+      <dd><p>A generated video.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -838,21 +885,6 @@ in Gemini API.</p>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.GenerateVideosSource.html">GenerateVideosSource</a></dt>
       <dd><p>A set of source input(s) for video generation.</p>
-</dd>
-    </dl>
-    <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.GeneratedImage.html">GeneratedImage</a></dt>
-      <dd><p>An output image.</p>
-</dd>
-    </dl>
-    <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.GeneratedImageMask.html">GeneratedImageMask</a></dt>
-      <dd><p>A generated image mask.</p>
-</dd>
-    </dl>
-    <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.GeneratedVideo.html">GeneratedVideo</a></dt>
-      <dd><p>A generated video.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -938,8 +970,9 @@ grounding type when no other type is specified. This data type is not supported 
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.GoogleMapsRouting.html">GoogleMapsRouting</a></dt>
-      <dd><p>Grounding with Google Maps Routing APIs (ComputeRoutes and SearchAlongRoute). This data type
-is not supported in Gemini API.</p>
+      <dd><p>Grounding with Google Maps Routing APIs (ComputeRoutes and SearchAlongRoute). Also enabled by
+default for Gemini 4 and later models when no grounding type is specified. This data type is
+not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -1482,6 +1515,16 @@ and the retirement time if applicable. This data type is not supported in Vertex
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.OmniHyperParameters.html">OmniHyperParameters</a></dt>
+      <dd><p>Hyperparameters for Omni LoRA tuning. This data type is not supported in Gemini API.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.OmniLoraTuningSpec.html">OmniLoraTuningSpec</a></dt>
+      <dd><p>Tuning Spec for Omni LoRA Model Tuning. This data type is not supported in Gemini API.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.Operation-1.html">Operation&lt;TOperation&gt;</a></dt>
       <dd><p>An abstract operation.</p>
 </dd>
@@ -1513,6 +1556,11 @@ same <code>Part</code> instance is considered invalid.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.PartialArg.html">PartialArg</a></dt>
+      <dd><p>Partial argument value of the function call. This data type is not supported in Gemini API.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.PartMediaResolution.html">PartMediaResolution</a></dt>
       <dd><p>Media resolution for the input media.</p>
 </dd>
@@ -1520,11 +1568,6 @@ same <code>Part</code> instance is considered invalid.</p>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.PartMediaResolutionLevelConverter.html">PartMediaResolutionLevelConverter</a></dt>
       <dd></dd>
-    </dl>
-    <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.PartialArg.html">PartialArg</a></dt>
-      <dd><p>Partial argument value of the function call. This data type is not supported in Gemini API.</p>
-</dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.PartnerModelTuningSpec.html">PartnerModelTuningSpec</a></dt>
@@ -1542,11 +1585,6 @@ same <code>Part</code> instance is considered invalid.</p>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.PointwiseMetricResult.html">PointwiseMetricResult</a></dt>
       <dd><p>Spec for pointwise metric result. This data type is not supported in Gemini API.</p>
-</dd>
-    </dl>
-    <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.PreTunedModel.html">PreTunedModel</a></dt>
-      <dd><p>A pre-tuned model for continuous tuning. This data type is not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -1568,6 +1606,11 @@ supported in Gemini API.</p>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.PreferenceOptimizationSpec.html">PreferenceOptimizationSpec</a></dt>
       <dd><p>Preference optimization tuning spec for tuning.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.PreTunedModel.html">PreTunedModel</a></dt>
+      <dd><p>A pre-tuned model for continuous tuning. This data type is not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -1845,7 +1888,8 @@ not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.RetrievalMetadata.html">RetrievalMetadata</a></dt>
-      <dd><p>Metadata returned to client when grounding is enabled.</p>
+      <dd><p>Metadata related to the retrieval grounding source. This is part of the <code>GroundingMetadata</code>
+returned when grounding is enabled.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -1892,7 +1936,9 @@ may be added in the future as needed.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.SearchEntryPoint.html">SearchEntryPoint</a></dt>
-      <dd><p>The entry point used to search for grounding sources.</p>
+      <dd><p>An entry point for displaying Google Search results. A <code>SearchEntryPoint</code> is populated when
+the grounding source for a model's response is Google Search. It provides information that you
+can use to display the search results in your application.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -1969,6 +2015,17 @@ they will always stay at the beginning of context window.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.SpreadsheetMetadata.html">SpreadsheetMetadata</a></dt>
+      <dd><p>Metadata describes the input spreadsheet content.  Set this in <code>Part.spreadsheet_metadata</code> or
+<code>FunctionResponsePart.spreadsheet_metadata</code> when <code>inline_data</code> or <code>file_data</code> contains a
+spreadsheet to configure static spreadsheet preprocessing.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.SpreadsheetMetadataContentLayerConverter.html">SpreadsheetMetadataContentLayerConverter</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.StartSensitivityConverter.html">StartSensitivityConverter</a></dt>
       <dd></dd>
     </dl>
@@ -2012,11 +2069,6 @@ image can also be provided as a destination for the subject to be applied to.</p
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.SupervisedTuningDataStats.html">SupervisedTuningDataStats</a></dt>
-      <dd><p>Tuning data statistics for Supervised Tuning. This data type is not supported in Gemini API.</p>
-</dd>
-    </dl>
-    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.SupervisedTuningDatasetDistribution.html">SupervisedTuningDatasetDistribution</a></dt>
       <dd><p>Dataset distribution for Supervised Tuning. This data type is not supported in Gemini API.</p>
 </dd>
@@ -2025,6 +2077,11 @@ image can also be provided as a destination for the subject to be applied to.</p
       <dt><a class="xref" href="Google.GenAI.Types.SupervisedTuningDatasetDistributionDatasetBucket.html">SupervisedTuningDatasetDistributionDatasetBucket</a></dt>
       <dd><p>Dataset bucket used to create a histogram for the distribution given a population of values.
 This data type is not supported in Gemini API.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.SupervisedTuningDataStats.html">SupervisedTuningDataStats</a></dt>
+      <dd><p>Tuning data statistics for Supervised Tuning. This data type is not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2038,6 +2095,10 @@ This data type is not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.TestTableItem.html">TestTableItem</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.TextNormalizationConverter.html">TextNormalizationConverter</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
@@ -2066,7 +2127,7 @@ This data type is not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ToolCall.html">ToolCall</a></dt>
-      <dd><p>A predicted server-side <code>ToolCall</code> returned from the model.  This message contains information
+      <dd><p>A predicted server-side <code>ToolCall</code> returned from the model. This message contains information
 about a tool that the model wants to invoke. The client is NOT expected to execute this
 <code>ToolCall</code>. Instead, the client should pass this <code>ToolCall</code> back to the API in a subsequent
 turn within a <code>Content</code> message, along with the corresponding <code>ToolResponse</code>.</p>
@@ -2098,7 +2159,7 @@ data type is not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ToolResponse.html">ToolResponse</a></dt>
-      <dd><p>The output from a server-side <code>ToolCall</code> execution.  This message contains the results of a
+      <dd><p>The output from a server-side <code>ToolCall</code> execution. This message contains the results of a
 tool invocation that was initiated by a <code>ToolCall</code> from the model. The client should pass this
 <code>ToolResponse</code> back to the API in a subsequent turn within a <code>Content</code> message, along with the
 corresponding <code>ToolCall</code>.</p>
@@ -2138,13 +2199,13 @@ corresponding <code>ToolCall</code>.</p>
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.TuningDataStats.html">TuningDataStats</a></dt>
-      <dd><p>The tuning data statistic values for TuningJob. This data type is not supported in Gemini API.</p>
+      <dt><a class="xref" href="Google.GenAI.Types.TuningDataset.html">TuningDataset</a></dt>
+      <dd><p>Supervised fine-tuning training dataset.</p>
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.TuningDataset.html">TuningDataset</a></dt>
-      <dd><p>Supervised fine-tuning training dataset.</p>
+      <dt><a class="xref" href="Google.GenAI.Types.TuningDataStats.html">TuningDataStats</a></dt>
+      <dd><p>The tuning data statistic values for TuningJob. This data type is not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2359,6 +2420,10 @@ rate.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.VideoMetadataContentLayerConverter.html">VideoMetadataContentLayerConverter</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.VideoOrientationConverter.html">VideoOrientationConverter</a></dt>
       <dd></dd>
     </dl>
@@ -2392,15 +2457,15 @@ API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="Google.GenAI.Types.WebSearch.html">WebSearch</a></dt>
-      <dd><p>Standard web search for grounding and related configurations. Only text results are returned.</p>
-</dd>
-    </dl>
-    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.WebhookConfig.html">WebhookConfig</a></dt>
       <dd><p>Configuration for webhook notifications.  Used to configure webhook endpoints that will
 receive notifications when long-running operations (e.g., batch jobs, video generation)
 complete.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.WebSearch.html">WebSearch</a></dt>
+      <dd><p>Standard web search for grounding and related configurations. Only text results are returned.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2468,6 +2533,11 @@ behavior. This field is currently only supported by the BidiGenerateContent meth
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.DocumentMetadataContentLayer.html">DocumentMetadataContentLayer</a></dt>
+      <dd><p>DocumentMetadataContentLayer</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.DynamicRetrievalConfigMode.html">DynamicRetrievalConfigMode</a></dt>
       <dd><p>The mode of the predictor to be used in dynamic retrieval.</p>
 </dd>
@@ -2479,7 +2549,7 @@ behavior. This field is currently only supported by the BidiGenerateContent meth
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.EmbeddingApiType.html">EmbeddingApiType</a></dt>
-      <dd><p>Enum representing the Gemini Enterprise Agent Platform embedding API to use.</p>
+      <dd><p>Enum representing the Gemini platform embedding API to use.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2509,8 +2579,8 @@ behavior. This field is currently only supported by the BidiGenerateContent meth
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.FinishReason.html">FinishReason</a></dt>
-      <dd><p>Output only. The reason why the model stopped generating tokens.  If empty, the model has not
-stopped generating the tokens.</p>
+      <dd><p>Output only. The reason why the model stopped generating tokens. If empty, the model has not
+stopped generating.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2603,12 +2673,17 @@ content will be blocked.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.MediaProcessing.html">MediaProcessing</a></dt>
-      <dd><p>How the model processes input media for understanding.</p>
+      <dd><p>How the model processes this part's media for understanding. Only meaningful for video parts
+(<code>inline_data</code> or <code>file_data</code> with video mime). Non-video parts ignore this field.</p>
 </dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.MediaResolution.html">MediaResolution</a></dt>
-      <dd><p>The media resolution to use.</p>
+      <dd><p>The token resolution at which input media content is sampled. This is used to control the
+trade-off between the quality of the response and the number of tokens used to represent the
+media. A higher resolution allows the model to perceive more detail, which can lead to a more
+nuanced response, but it will also use more tokens. This does not affect the image dimensions
+sent to the model.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2657,7 +2732,10 @@ behavior is to allow prominent people. This enum is not supported in Gemini API.
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ReinforcementTuningThinkingLevel.html">ReinforcementTuningThinkingLevel</a></dt>
-      <dd><p>Represents how much to think for the tuning job.</p>
+      <dd><p>Indicates the maximum thinking depth during tuning. Starting from Gemini 3.5 models, the old
+thinking_budget will no longer be supported and will result in a user error if set. Instead,
+users should use the thinking_level parameter to control the maximum thinking depth. This enum
+is not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2691,6 +2769,11 @@ behavior is to allow prominent people. This enum is not supported in Gemini API.
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.SpreadsheetMetadataContentLayer.html">SpreadsheetMetadataContentLayer</a></dt>
+      <dd><p>SpreadsheetMetadataContentLayer</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.StartSensitivity.html">StartSensitivity</a></dt>
       <dd><p>Start of speech sensitivity.</p>
 </dd>
@@ -2701,13 +2784,18 @@ behavior is to allow prominent people. This enum is not supported in Gemini API.
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.TextNormalization.html">TextNormalization</a></dt>
+      <dd><p>Controls text normalization before speech synthesis.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ThinkingLevel.html">ThinkingLevel</a></dt>
       <dd><p>The number of thoughts tokens that the model should generate.</p>
 </dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ToolType.html">ToolType</a></dt>
-      <dd><p>The type of tool in the function call.</p>
+      <dd><p>The type of tool that was called.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2780,6 +2868,11 @@ Gemini API.</p>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.VideoGenerationReferenceType.html">VideoGenerationReferenceType</a></dt>
       <dd><p>Enum for the reference type of a video generation reference image.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.VideoMetadataContentLayer.html">VideoMetadataContentLayer</a></dt>
+      <dd><p>VideoMetadataContentLayer</p>
 </dd>
     </dl>
     <dl class="jumplist">
